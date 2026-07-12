@@ -10,7 +10,7 @@ Currently a **Web Developer at TeamFicient** (remote, US), where I previously
 **led the cybersecurity area** — vulnerability analysis, pentesting, and security advisory.
 
 - 🔭 Building full-stack apps with **Django, Next.js, and React**
-- 🛡️ Practicing offensive security & pentesting on **Hack The Box**
+- 🛡️ **Skilled** rank on **Hack The Box** (Lvl 36 · 16 machines & 22 challenges solved)
 - 🌱 Currently going deeper on **cloud architecture**
 - ⚡ 2+ years delivering autonomously on international remote teams
 
@@ -27,6 +27,7 @@ Currently a **Web Developer at TeamFicient** (remote, US), where I previously
 
 ### 🚀 Featured projects
 
+- **[Happy Paws Píllaro](https://github.com/happypawspillaro/happypaws)** — web platform for an animal-rescue foundation: adoptions, medical-case fundraising, and community reports. Django 5 + HTMX + Bootstrap, Dockerized with PostgreSQL. *(co-built)*
 - **[floraluz-web](https://github.com/unixkarma/floraluz_web)** — business website built with Next.js, TypeScript & Tailwind ([live](https://floraluz-web.vercel.app))
 - **[mapa](https://github.com/unixkarma/mapa)** — full-stack crime map of Ecuador (Python backend + JS frontend)
 
