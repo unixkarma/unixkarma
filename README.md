@@ -1,37 +1,42 @@
-<h1 align="center">Hi, I'm Nicolas 👋</h1>
-<p align="center"><b>Software Developer & Cybersecurity Specialist</b></p>
-<p align="center">Quito, Ecuador · Remote-first · 🇪🇸 Spanish · 🇬🇧 English · 🇫🇷 French (basic)</p>
+<h1 align="center">Hi, I'm Nicolás 👋</h1>
+<p align="center"><b>Full-Stack Developer (Next.js · Django · PostgreSQL) · Security</b></p>
+<p align="center">Quito, Ecuador (UTC−5) · Remote · 🇪🇸 Spanish · 🇬🇧 English · 🇫🇷 French (basic)</p>
 
 ---
 
-I'm a full-stack developer with a cybersecurity edge. I build and ship web
-products end to end, and I sharpen my offensive-security skills on Hack The Box.
-Currently a **Web Developer at TeamFicient** (remote, US), where I previously
-**led the cybersecurity area** — vulnerability analysis, pentesting, and security advisory.
+I build web products end to end and I look at them the way an attacker would.
+I spent two years working remotely for **TeamFicient** (Chicago), building features in
+Django and Next.js and, for part of that time, coordinating security on a 5-person SOC:
+pentests, vulnerability assessments and alert triage on our internal apps.
 
-- 🔭 Building full-stack apps with **Django, Next.js, and React**
+These days I'm building my own SaaS products for Ecuadorian businesses, with AI features on the
+**Claude API**, and I use **Claude Code** every day.
+
 - 🛡️ **Skilled** rank on **Hack The Box** (Lvl 36 · 16 machines & 22 challenges solved)
-- 🌱 Currently going deeper on **cloud architecture**
-- ⚡ 2+ years delivering autonomously on international remote teams
+- 🎥 Security and Linux videos in Spanish on [YouTube](https://youtube.com/@unixkarma)
+- 🎛️ I also make music as [floraluz](https://floraluz.xyz)
+
+### 🚀 Projects
+
+- **[ConducEC](https://conducec.com)**: SaaS for driving schools in Ecuador. Admin, instructor and student portals, regulator (ANT) hour limits checked in real time, and an AI assistant on the Claude API with role-scoped tools, document search and a cost budget per school. Next.js 16, Supabase (Postgres + RLS), Playwright. *Private repo, demo on request.*
+- **[Cumplo](https://cumploec.com)**: helps Ecuadorian websites comply with the data protection law (LOPDP): privacy policy generator, cookie banner with consent logging, and a portal for data-access requests. Next.js 16, Supabase. *Private repo.*
+- **[Happy Paws Píllaro](https://github.com/happypawspillaro/happypaws)**: platform for an animal-rescue foundation: adoptions, medical-case fundraising and community reports. Django 6, HTMX, PostgreSQL, Docker. Live at [happypawspillaro.org](https://happypawspillaro.org). *(co-built)*
+- **[security-blog](https://github.com/unixkarma/security-blog)**: Hack The Box writeups and web exploitation notes.
 
 ### 🛠️ Tech
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
-### 🚀 Featured projects
-
-- **[Happy Paws Píllaro](https://github.com/happypawspillaro/happypaws)** — web platform for an animal-rescue foundation: adoptions, medical-case fundraising, and community reports. Django 5 + HTMX + Bootstrap, Dockerized with PostgreSQL. *(co-built)*
-- **[floraluz-web](https://github.com/unixkarma/floraluz_web)** — business website built with Next.js, TypeScript & Tailwind ([live](https://floraluz-web.vercel.app))
-- **[mapa](https://github.com/unixkarma/mapa)** — full-stack crime map of Ecuador (Python backend + JS frontend)
 
 ### 📫 Reach me
 
-[![Email](https://img.shields.io/badge/Email-bohooobo@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:bohooobo@gmail.com)
+[![Email](https://img.shields.io/badge/Email-nicokernelpanic@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:nicokernelpanic@gmail.com)
 [![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=flat&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/1953006)
