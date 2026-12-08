@@ -21,7 +21,7 @@ These days I'm building my own SaaS products for Ecuadorian businesses, with AI 
 - **[ConducEC](https://conducec.com)**: SaaS for driving schools in Ecuador. Admin, instructor and student portals, regulator (ANT) hour limits checked in real time, and an AI assistant on the Claude API with role-scoped tools, document search and a cost budget per school. Next.js 16, Supabase (Postgres + RLS), Playwright. *Private repo, demo on request.*
 - **[Cumplo](https://cumploec.com)**: helps Ecuadorian websites comply with the data protection law (LOPDP): privacy policy generator, cookie banner with consent logging, and a portal for data-access requests. Next.js 16, Supabase. *Private repo.*
 - **[Happy Paws Píllaro](https://github.com/happypawspillaro/happypaws)**: platform for an animal-rescue foundation: adoptions, medical-case fundraising and community reports. Django 6, HTMX, PostgreSQL, Docker. Live at [happypawspillaro.org](https://happypawspillaro.org). *(co-built)*
-- **[security-blog](https://github.com/unixkarma/security-blog)**: Hack The Box writeups and web exploitation notes.
+- **[security-blog](https://unixkarma-security.vercel.app)**: Hack The Box notes and my security videos, organized by topic ([repo](https://github.com/unixkarma/security-blog)).
 
 ### 🛠️ Tech
 
