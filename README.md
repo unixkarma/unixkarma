@@ -13,7 +13,7 @@ These days I'm building my own SaaS products for Ecuadorian businesses, with AI 
 **Claude API**, and I use **Claude Code** every day.
 
 - 🛡️ **Skilled** rank on **Hack The Box** (Lvl 36 · 16 machines & 22 challenges solved)
-- 🎥 Security and Linux videos in Spanish on [YouTube](https://youtube.com/@unixkarma)
+- 🎥 Security and Linux videos in Spanish on [YouTube](https://youtube.com/@unixkarma) ([index by topic](https://github.com/unixkarma/unixkarma-videos))
 - 🎛️ I also make music as [floraluz](https://floraluz.xyz)
 
 ### 🚀 Projects
