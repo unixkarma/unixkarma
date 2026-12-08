@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nicolás 👋</h1>
+<h1 align="center">Hi, I'm Nicolás (unixkarma)</h1>
 <p align="center"><b>Full-Stack Developer (Next.js · Django · PostgreSQL) · Security</b></p>
 <p align="center">Quito, Ecuador (UTC−5) · Remote · 🇪🇸 Spanish · 🇬🇧 English · 🇫🇷 French (basic)</p>
 
